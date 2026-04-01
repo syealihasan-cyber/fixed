@@ -1,0 +1,37 @@
+# robots.txt for Verde Hut
+# https://verdehut.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin panel from indexing
+Disallow: /admin
+
+# Sitemap location
+Sitemap: https://verdehut.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Specific rules for Googlebot
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+
+# Specific rules for Bingbot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+
+# Block common bots that waste bandwidth
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
